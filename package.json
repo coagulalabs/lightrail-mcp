@@ -1,0 +1,39 @@
+{
+  "name": "lightrail-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for LightRail: non-custodial swap, bridge and stake routing, and an agent economy, as unsigned transactions.",
+  "mcpName": "io.github.coagulalabs/lightrail",
+  "type": "module",
+  "bin": {
+    "lightrail-mcp": "index.js"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "lightrail",
+    "defi",
+    "swap",
+    "bridge",
+    "cross-chain",
+    "non-custodial",
+    "ai-agents",
+    "erc-8004"
+  ],
+  "homepage": "https://www.lightrail.exchange",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coagulalabs/lightrail-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/coagulalabs/lightrail-mcp/issues"
+  },
+  "license": "MIT"
+}

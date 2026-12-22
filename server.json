@@ -1,0 +1,42 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.coagulalabs/lightrail",
+  "title": "LightRail",
+  "description": "Non-custodial swap, bridge and stake routing for agents; returns unsigned transactions.",
+  "version": "0.1.0",
+  "websiteUrl": "https://www.lightrail.exchange",
+  "repository": {
+    "url": "https://github.com/coagulalabs/lightrail-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.lightrail.exchange/api/agent/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer lr_agent_… from lightrail.exchange/agent-keys. Optional: chains, tokens and quotes work without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "lightrail-mcp",
+      "version": "0.1.0",
+      "transport": { "type": "stdio" },
+      "environmentVariables": [
+        {
+          "name": "LIGHTRAIL_API_KEY",
+          "description": "Agent key from lightrail.exchange/agent-keys. Optional: chains, tokens and quotes work without it.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
