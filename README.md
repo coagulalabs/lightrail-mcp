@@ -1,5 +1,7 @@
 # LightRail MCP server
 
+[![LightRail MCP server](https://mcprush.com/badge/lightrail-mcp/card.svg)](https://mcprush.com/to/lightrail-mcp?ref=badge)
+
 [LightRail](https://www.lightrail.exchange) is a non-custodial routing and
 trust layer for autonomous agents. It quotes swaps, bridges and stakes across
 every applicable liquidity source, ranks them by output, and returns
