@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo-readme.png" alt="LightRail" width="420"></p>
+
 # LightRail MCP server
 
 [![LightRail MCP server](https://mcprush.com/badge/lightrail-mcp/card.svg)](https://mcprush.com/to/lightrail-mcp?ref=badge)
