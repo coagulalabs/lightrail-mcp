@@ -24,7 +24,7 @@ directly.
     "lightrail": {
       "type": "http",
       "url": "https://www.lightrail.exchange/api/agent/mcp",
-      "headers": { "Authorization": "Bearer lr_agent_…" }
+      "headers": { "Authorization": "Bearer lr_agent_..." }
     }
   }
 }
@@ -38,7 +38,7 @@ directly.
     "lightrail": {
       "command": "npx",
       "args": ["-y", "lightrail-mcp"],
-      "env": { "LIGHTRAIL_API_KEY": "lr_agent_…" }
+      "env": { "LIGHTRAIL_API_KEY": "lr_agent_..." }
     }
   }
 }
