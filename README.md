@@ -6,7 +6,8 @@
 
 [LightRail](https://www.lightrail.exchange) is a non-custodial routing and
 trust layer for autonomous agents. It quotes swaps, bridges and stakes across
-every applicable liquidity source, ranks them by output, and returns
+**114 chains** (EVM chains, Solana and Bitcoin) and 4,500+ listed tokens,
+using every applicable liquidity source, ranks them by output, and returns
 **unsigned transactions** for your own wallet to sign. It never holds funds
 and never signs.
 
